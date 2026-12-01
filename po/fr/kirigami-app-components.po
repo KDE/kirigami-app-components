@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: kirigami-app-components\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 05:19+0000\n"
-"PO-Revision-Date: 2026-04-15 23:04+0200\n"
+"PO-Revision-Date: 2026-11-28 09:49+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: actioncollection/keysequencehelper.cpp:134
 #, kde-format
@@ -178,13 +178,13 @@ msgstr "Annuler l'enregistrement de la séquence de touches"
 #, kde-format
 msgctxt "KDE title besides logo in the About KDE page"
 msgid "KDE"
-msgstr ""
+msgstr "KDE"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:67
 #, kde-format
 msgctxt "KDE motto in About KDE page"
 msgid "Be Free!"
-msgstr ""
+msgstr "Soyez libre !"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:78
 #, kde-format
@@ -200,18 +200,29 @@ msgid ""
 "the world's finest Free Software. Everyone is welcome to join and contribute "
 "to KDE, including you."
 msgstr ""
+"KDE est une communauté mondiale d'ingénieurs en logiciels, d'artistes, "
+"d'écrivains, de traducteurs et de créateurs engagés dans le développement de "
+"logiciels libres. KDE produit l'environnement de bureau Plasma, des "
+"centaines d'applications et les nombreuses bibliothèques logicielles qui les "
+"prennent en charge.\n"
+"\n"
+"KDE est une entreprise collaborative : aucune entité unique ne contrôle sa "
+"direction ou ses produits. Au lieu de cela, nous travaillons tous ensemble "
+"pour atteindre l'objectif commun : construire les meilleurs logiciels libres "
+"du monde. Tout le monde est le bienvenu pour participer et contribuer à KDE, "
+"y compris vous."
 
 #: actioncollection/qml/private/AboutKDEPage.qml:90
 #, kde-format
 msgctxt "Link to kde.org"
 msgid "Homepage"
-msgstr ""
+msgstr "Page d'accueil"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:97
 #, kde-format
 msgctxt "Form bugs section title"
 msgid "Report bugs"
-msgstr ""
+msgstr "Signaler les bogues"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:103
 #, kde-format
@@ -228,18 +239,30 @@ msgid ""
 "tracking system to register your wish. Make sure you use the severity called "
 "\"Wishlist\"."
 msgstr ""
+"Les logiciels peuvent toujours être améliorés et l'équipe de KDE est prête à "
+"le faire. Cependant, vous - la personne utilisatrice - devez nous faire un "
+"signalement quand quelque chose ne fonctionne pas comme prévu ou pourrait "
+"être fait mieux.\n"
+"\n"
+"KDE possède un système de suivi de bogues. Veuillez utiliser le bouton ci-"
+"dessous pour créer un rapport de bogue ou la page « À propos » du logiciel "
+"pour créer un rapport de bogue spécifique à cette application.\n"
+"\n"
+"Si vous avez une suggestion d'amélioration, alors, vous êtes invités à "
+"utiliser le système de suivi des bogues pour enregistrer votre souhait. "
+"Veuillez vous assurer de bien utiliser la sévérité nommée « Souhait »."
 
 #: actioncollection/qml/private/AboutKDEPage.qml:116
 #, kde-format
 msgctxt "Link to bugzilla"
 msgid "Report a bug"
-msgstr ""
+msgstr "Signaler un bogue"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:123
 #, kde-format
 msgctxt "Form section title about getting involved"
 msgid "Join us"
-msgstr ""
+msgstr "Rejoignez-nous"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:128
 #, kde-format
@@ -249,24 +272,29 @@ msgid ""
 "You can join the language teams that translate program interfaces. You can "
 "provide graphics, themes, sounds, and improved documentation. You decide!"
 msgstr ""
+"Vous n'avez pas besoin d'être un développeur de logiciels pour être membre "
+"de l'équipe KDE. Vous pouvez rejoindre les équipes linguistiques qui "
+"traduisent les interfaces du programme. Vous pouvez fournir des graphiques, "
+"des thèmes, des sons et une documentation améliorée. C'est à vous de "
+"décider !"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:139
 #, kde-format
 msgctxt "Link to wiki page get involved"
 msgid "Get Involved"
-msgstr ""
+msgstr "Impliquez-vous"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:150
 #, kde-format
 msgctxt "Link to develop.kde.org"
 msgid "Developer Documentation"
-msgstr ""
+msgstr "Documentation de développement"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:157
 #, kde-format
 msgctxt "Form section title about donations"
 msgid "Support us"
-msgstr ""
+msgstr "Aidez nous"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:162
 #, kde-format
@@ -289,18 +317,34 @@ msgid ""
 "\n"
 "Thank you very much in advance for your support."
 msgstr ""
+"Les logiciels de KDE sont et seront toujours disponibles gratuitement. "
+"Cependant, leurs développements ne sont pas gratuits.\n"
+"\n"
+"Pour soutenir le développement, la communauté de KDE a créé l'entité KDE e."
+"V., une organisation à but non lucratif fondée légalement en Allemagne. KDE "
+"e.V. représente la communauté de KDE en matière juridique et financière.\n"
+"\n"
+"KDE bénéficie de nombreux types de contributions, y compris financières. "
+"Nous utilisons les fonds pour rembourser les membres et d'autres personnes "
+"pour les dépenses qu'ils engagent lors de leurs contributions. Des fonds "
+"supplémentaires sont affectés à l'appui juridique et à l'organisation de "
+"conférences et de réunions.\n"
+"\n"
+"Nous aimerions vous encourager à soutenir nos efforts par un don financier.\n"
+"\n"
+"Merci beaucoup d'avance pour votre soutien."
 
 #: actioncollection/qml/private/AboutKDEPage.qml:176
 #, kde-format
 msgctxt "link to ev.kde.org"
 msgid "KDE e.V."
-msgstr ""
+msgstr "KDE e.V."
 
 #: actioncollection/qml/private/AboutKDEPage.qml:187
 #, kde-format
 msgctxt "Link to donation page"
 msgid "Donate"
-msgstr ""
+msgstr "Faire un don"
 
 #: actioncollection/qml/ShortcutsEditor.qml:36
 #, kde-format
