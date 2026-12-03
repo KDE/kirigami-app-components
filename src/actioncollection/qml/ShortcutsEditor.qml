@@ -149,6 +149,7 @@ Kirigami.ScrollablePage {
                     id: keySequenceItem
                     Layout.fillWidth: true
                     modifierlessAllowed: root.allowModifierlessShortcuts
+                    checkForConflictsAgainst: AC.KeySequenceHelper.GlobalShortcuts | AC.KeySequenceHelper.OwnShortcuts
 
                     defaultKeySequence: shortcutDialog.actionDescription?.defaultShortcut ?? ""
 
@@ -175,6 +176,7 @@ Kirigami.ScrollablePage {
                     id: alternateKeySequenceItem
                     Layout.fillWidth: true
                     modifierlessAllowed: root.allowModifierlessShortcuts
+                    checkForConflictsAgainst: AC.KeySequenceHelper.GlobalShortcuts | AC.KeySequenceHelper.OwnShortcuts
 
                     defaultKeySequence: shortcutDialog.actionDescription?.defaultAlternateShortcut ?? ""
 
