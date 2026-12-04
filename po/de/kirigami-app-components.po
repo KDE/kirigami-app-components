@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kirigami-app-components\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 05:19+0000\n"
+"POT-Creation-Date: 2026-12-03 14:27+0000\n"
 "PO-Revision-Date: 2026-10-11 22:55+0200\n"
 "Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -324,19 +324,19 @@ msgctxt "@title:window"
 msgid "Shortcut: %1"
 msgstr "Kurzbefehl: %1"
 
-#: actioncollection/qml/ShortcutsEditor.qml:155
+#: actioncollection/qml/ShortcutsEditor.qml:156
 #, kde-format
 msgctxt "@label"
 msgid "Shortcut:"
 msgstr "Kurzbefehl:"
 
-#: actioncollection/qml/ShortcutsEditor.qml:181
+#: actioncollection/qml/ShortcutsEditor.qml:183
 #, kde-format
 msgctxt "@label"
 msgid "Alternative:"
 msgstr "Alternative:"
 
-#: actioncollection/qml/ShortcutsEditor.qml:248
+#: actioncollection/qml/ShortcutsEditor.qml:250
 #, kde-format
 msgctxt "Placeholder message"
 msgid "No shortcuts found"

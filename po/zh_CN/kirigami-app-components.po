@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 05:19+0000\n"
+"POT-Creation-Date: 2026-12-03 14:27+0000\n"
 "PO-Revision-Date: 2026-05-15 18:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -349,19 +349,19 @@ msgctxt "@title:window"
 msgid "Shortcut: %1"
 msgstr "快捷键：%1"
 
-#: actioncollection/qml/ShortcutsEditor.qml:155
+#: actioncollection/qml/ShortcutsEditor.qml:156
 #, kde-format
 msgctxt "@label"
 msgid "Shortcut:"
 msgstr "快捷键："
 
-#: actioncollection/qml/ShortcutsEditor.qml:181
+#: actioncollection/qml/ShortcutsEditor.qml:183
 #, kde-format
 msgctxt "@label"
 msgid "Alternative:"
 msgstr "备选快捷键："
 
-#: actioncollection/qml/ShortcutsEditor.qml:248
+#: actioncollection/qml/ShortcutsEditor.qml:250
 #, kde-format
 msgctxt "Placeholder message"
 msgid "No shortcuts found"
