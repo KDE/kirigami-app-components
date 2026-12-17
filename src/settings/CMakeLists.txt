@@ -17,7 +17,7 @@ ecm_add_qml_module(settingsplugin
 ecm_generate_qdoc(settingsplugin kirigamisettings.qdocconf)
 
 ecm_target_qml_sources(settingsplugin SOURCES
-    SettingsViewController.qml
+    SettingsView.qml
     SettingsModule.qml
     SpellcheckingSettingsModule.qml
     ShortcutsSettingsModule.qml

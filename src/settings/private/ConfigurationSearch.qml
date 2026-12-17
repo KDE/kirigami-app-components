@@ -66,11 +66,8 @@ QtObject {
     function acceptFirstResult(): void {
         queryTimer.stop();
         // Assigning searchText synchronously updates filteredModules
-        print("ACCEPRFIRST",root.filteredModules)
         root.searchText = root.filterText.trim();
-        print("ACCEPRFIRST2",root.filteredModules,"-",root.searchText)
         if (root.filteredModules.length > 0) {
-            print("EMITTING")
             root.resultAccepted(root.filteredModules[0]);
         }
     }
