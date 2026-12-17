@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kirigami-app-components\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 14:27+0000\n"
-"PO-Revision-Date: 2026-06-03 13:16+0300\n"
+"PO-Revision-Date: 2026-12-17 00:08+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: actioncollection/keysequencehelper.cpp:134
 #, kde-format
@@ -180,13 +180,13 @@ msgstr "Atsisakyti klavišų sekos įrašymо"
 #, kde-format
 msgctxt "KDE title besides logo in the About KDE page"
 msgid "KDE"
-msgstr ""
+msgstr "KDE"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:67
 #, kde-format
 msgctxt "KDE motto in About KDE page"
 msgid "Be Free!"
-msgstr ""
+msgstr "Būkite laisvi!"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:78
 #, kde-format
@@ -202,18 +202,27 @@ msgid ""
 "the world's finest Free Software. Everyone is welcome to join and contribute "
 "to KDE, including you."
 msgstr ""
+"KDE yra pasaulinio masto bendruomenė, kurią sudaro programinės įrangos "
+"inžinieriai, dailininkai, rašytojai, vertėjai bei kūrėjai, kurie yra "
+"pasišventę laisvosios programinės įrangos plėtojimui. KDE kuria Plasma "
+"darbalaukio aplinką, šimtus programų ir daugybę jas palaikančių bibliotekų.\n"
+"\n"
+"KDE yra bendradarbiavimo organizacija: jokia esybė nevaldo jos krypties ar "
+"produktų. Vietoj to, mes kartu dirbame, kad pasiektume bendrą tikslą – "
+"sukurtume geriausią pasaulyje laisvąją programinę įrangą. Visi, įskaitant ir "
+"jus, yra kviečiami prisijungti ir talkinti KDE."
 
 #: actioncollection/qml/private/AboutKDEPage.qml:90
 #, kde-format
 msgctxt "Link to kde.org"
 msgid "Homepage"
-msgstr ""
+msgstr "Internetinė svetainė"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:97
 #, kde-format
 msgctxt "Form bugs section title"
 msgid "Report bugs"
-msgstr ""
+msgstr "Praneškite apie klaidas"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:103
 #, kde-format
@@ -230,18 +239,31 @@ msgid ""
 "tracking system to register your wish. Make sure you use the severity called "
 "\"Wishlist\"."
 msgstr ""
+"Programinė įranga visada gali būti tobulinama ir KDE komanda yra pasiryžusi "
+"tai daryti. Vis dėlto, būtent jūs – naudotojas – privalote mums pranešti, "
+"kai kas nors neveikia taip, kaip turėtų arba, jei kas nors gali būti "
+"padaryta geriau.\n"
+"\n"
+"KDE turi klaidų sekimo sistemą. Naudokite žemiau esantį mygtuką, kad "
+"praneštumėte apie klaidą arba pasinaudokite programos „Apie“ puslapiu, kad "
+"praneštumėte apie konkrečios programos klaidą.\n"
+"\n"
+"Jei turite pasiūlymą kaip galima ką nors patobulinti, esate kviečiami "
+"naudotis klaidų sekimo sistema ir užregistruoti savo pasiūlymą. "
+"Įsitikinkite, kad naudosite svarbą, pavadinimu „Pageidavimas (angl. "
+"Wishlist)“."
 
 #: actioncollection/qml/private/AboutKDEPage.qml:116
 #, kde-format
 msgctxt "Link to bugzilla"
 msgid "Report a bug"
-msgstr ""
+msgstr "Pranešti apie klaidą"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:123
 #, kde-format
 msgctxt "Form section title about getting involved"
 msgid "Join us"
-msgstr ""
+msgstr "Prisijunkite prie mūsų"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:128
 #, kde-format
@@ -251,24 +273,28 @@ msgid ""
 "You can join the language teams that translate program interfaces. You can "
 "provide graphics, themes, sounds, and improved documentation. You decide!"
 msgstr ""
+"Norėdami būti KDE komandos dalimi, neprivalote būti programinės įrangos "
+"programuotoju. Galite prisijungti prie nacionalinių komandų, verčiančių "
+"programų sąsajas. Galite teikti grafinius paveikslus, apipavidalinimus, "
+"garsus bei patobulintą dokumentaciją. Spręskite patys!"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:139
 #, kde-format
 msgctxt "Link to wiki page get involved"
 msgid "Get Involved"
-msgstr ""
+msgstr "Įsitraukite"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:150
 #, kde-format
 msgctxt "Link to develop.kde.org"
 msgid "Developer Documentation"
-msgstr ""
+msgstr "Plėtotojo dokumentacija"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:157
 #, kde-format
 msgctxt "Form section title about donations"
 msgid "Support us"
-msgstr ""
+msgstr "Paremkite mus"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:162
 #, kde-format
@@ -291,18 +317,29 @@ msgid ""
 "\n"
 "Thank you very much in advance for your support."
 msgstr ""
+"KDE programinė įranga yra ir visada bus nemokama, vis dėlto, jos plėtojimas "
+"nėra nemokamas.\n"
+"\n"
+"Norėdama palaikyti plėtojimą, KDE bendruomenė įkūrė „KDE e.V.“ – ne pelno "
+"organizaciją, kuri teisiškai įsteigta Vokietijoje. „KDE e.V.“ atstovauja KDE "
+"bendruomenę teisiniuose ir finansiniuose reikaluose.\n"
+"\n"
+"KDE praverčia įvairi parama, įskaitant ir finansinį palaikymą. Mes naudojame "
+"lėšas, kad apmokėtume dalyviams ir kitiems asmenims jų išlaidas, kurias jie "
+"patiria talkindami projektui. Kitos lėšos yra naudojamos teisiniam "
+"palaikymui ir konferencijų bei susitikimų organizavimui."
 
 #: actioncollection/qml/private/AboutKDEPage.qml:176
 #, kde-format
 msgctxt "link to ev.kde.org"
 msgid "KDE e.V."
-msgstr ""
+msgstr "KDE e.V."
 
 #: actioncollection/qml/private/AboutKDEPage.qml:187
 #, kde-format
 msgctxt "Link to donation page"
 msgid "Donate"
-msgstr ""
+msgstr "Paremkite"
 
 #: actioncollection/qml/ShortcutsEditor.qml:36
 #, kde-format
