@@ -1,0 +1,136 @@
+/*
+    SPDX-License-Identifier: LGPL-2.0-or-later OR LicenseRef-KDE-Accepted-LGPL
+    SPDX-FileCopyrightText: 2026 Marco Martin <mart@kde.org>
+*/
+
+/*!
+   \qmlmodule org.kde.kirigami.settings
+   \title Kirigami Settings QML Types
+   \brief Pages and navigation for application settings.
+
+   The Settings module presents an application's configuration pages in a
+   desktop window or in the application's page stack on mobile. Import it
+   with an alias:
+
+   \qml
+   import org.kde.kirigami.settings as Settings
+   \endqml
+
+   \section1 Organizing settings pages
+
+   A \l SettingsViewController owns a list of \l SettingsModule objects.
+   Each module describes one settings page: its identifier, label, icon, and
+   the component used to create the page. The view shows a list beside the
+   selected page on desktop. On mobile, it shows the list first and opens a
+   selected page in the application window's page stack.
+
+   A desktop settings window with the selected page beside the module list:
+
+   \image settingsdialogdesktop.png Desktop settings window with the Appearance page selected
+
+   A mobile settings page with modules grouped under headings:
+
+   \image settingsdialogmobile.png Mobile settings page with Settings and About groups
+
+   Set \c window to the application's \c Kirigami.ApplicationWindow
+   before calling \c open(). A module's \c page property is a
+   \c Component. A \l {Kirigami::ScrollablePage} hosting a
+   \l {Kirigami::Form} is a convenient root for a settings page:
+
+   \qml
+   import QtQuick
+   import QtQuick.Controls as Controls
+   import org.kde.kirigami as Kirigami
+   import org.kde.kirigami.settings as Settings
+
+   Kirigami.ApplicationWindow {
+       id: window
+
+       Component {
+           id: generalPage
+
+           Kirigami.ScrollablePage {
+               title: i18nc("@title", "General")
+
+               Kirigami.Form {
+                   Kirigami.FormGroup {
+                       title: i18nc("@title:group", "Appearance")
+
+                       Kirigami.FormEntry {
+                           contentItem: Controls.CheckBox {
+                               text: i18nc("@option:check", "Use dark colors")
+                           }
+                       }
+                   }
+               }
+           }
+       }
+
+       Settings.SettingsViewController {
+           id: settingsView
+           window: window
+
+           modules: [
+               Settings.SettingsModule {
+                   moduleId: "general"
+                   text: i18nc("@action:button", "General")
+                   icon.name: "preferences-system-symbolic"
+                   page: generalPage
+               }
+           ]
+       }
+
+       Controls.Button {
+           text: i18nc("@action:button", "Settings")
+           onClicked: settingsView.open()
+       }
+   }
+   \endqml
+
+   Add more \l SettingsModule objects to \c modules for more pages.
+   Give each module a distinct \c moduleId. Pass that ID to
+   \c {settingsView.open("general")} to select a page when opening the
+   settings view. Without an ID, desktop opens the first module and mobile
+   shows the module list.
+
+   \section1 Controlling modules
+
+   Set a module's \c visible property to hide it from the settings list.
+   Set \c category to a translated heading to group modules on mobile;
+   modules with the default category appear in the main Settings group.
+
+   The search field filters modules by their \c text and \c keywords.
+   Set \c searchable to \c false for modules that should not be matched by
+   their text, such as About pages; their \c keywords are still searched.
+   Search does not open or index module pages.
+
+   The view creates each page on its first visit and caches it for later
+   visits. Use \c initialProperties to pass values needed at creation time.
+   For example, if the page component declares a \c {required property string
+   accountName}, initialize it like this:
+
+   \qml
+   Settings.SettingsModule {
+       moduleId: "account"
+       text: i18nc("@action:button", "Account")
+       page: accountPage
+       initialProperties: () => ({ accountName: window.activeAccountName })
+   }
+   \endqml
+
+   Changes to these values after the page has been created need regular QML
+   bindings or signals; \c initialProperties is called only when creating
+   the page.
+
+   \section1 Ready-made modules
+
+   \l SpellcheckingSettingsModule supplies a spellchecking settings
+   page where the platform supports it. \l ShortcutsSettingsModule
+   supplies a keyboard shortcut editor on desktop. Add either type to
+   \c modules alongside your own \l SettingsModule objects.
+
+   \sa SettingsViewController
+   \sa SettingsModule
+   \sa SpellcheckingSettingsModule
+   \sa ShortcutsSettingsModule
+ */
