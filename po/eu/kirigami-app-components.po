@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kirigami-app-components\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 14:27+0000\n"
+"POT-Creation-Date: 2026-12-21 14:55+0000\n"
 "PO-Revision-Date: 2026-08-18 00:40+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -351,3 +351,150 @@ msgstr "Ez da lasterbiderik aurkitu"
 msgctxt "About [application name]"
 msgid "About %1…"
 msgstr "%1(e)ri buruz…"
+
+#: settings/private/ConfigDesktopSidebar.qml:73
+#: settings/private/ConfigMobilePage.qml:112
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No matching settings"
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:42
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Enable automatic spell checking"
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:53
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Ignore uppercase words"
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:64
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Ignore hyphenated words"
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:76
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Detect language automatically"
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:88
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Selected default language:"
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:95
+#, fuzzy, kde-format
+#| msgctxt "No shortcut defined"
+#| msgid "None"
+msgctxt "No selected language"
+msgid "None"
+msgstr "Bat ere ez"
+
+#: settings/private/SonnetConfigPage.qml:115
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Additional Spell Checking Languages"
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:121
+#, kde-format
+msgid ""
+"%1 will provide spell checking and suggestions for the languages listed here "
+"when autodetection is enabled."
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:128
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Personal Dictionary"
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:143
+#, kde-format
+msgctxt "@title:window"
+msgid "Spell checking languages"
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:158
+#, fuzzy, kde-format
+#| msgctxt "Default shortcut label when there is no shortcut"
+#| msgid "Default: None"
+msgid "Default Language"
+msgstr "Lehenetsia: bat ere ez"
+
+#: settings/private/SonnetConfigPage.qml:171
+#, kde-format
+msgctxt "@title:window"
+msgid "Spell checking dictionary"
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:178
+#, kde-format
+msgctxt "Placeholder message"
+msgid "Add a new word to your personal dictionary…"
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:181
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Word"
+msgstr ""
+
+#: settings/private/SonnetConfigPage.qml:216
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete word"
+msgstr ""
+
+#: settings/SettingsView.qml:88
+#, kde-format
+msgctxt "@title:window"
+msgid "Settings"
+msgstr ""
+
+#: settings/ShortcutsSettingsModule.qml:25
+#, fuzzy, kde-format
+#| msgctxt "@title:dialog"
+#| msgid "Reserved Shortcut"
+msgid "Keyboard Shortcuts"
+msgstr "Lasterbide erreserbatua"
+
+#: settings/ShortcutsSettingsModule.qml:31
+#, kde-format
+msgid "Hotkey"
+msgstr ""
+
+#: settings/ShortcutsSettingsModule.qml:32
+#, kde-format
+msgid "Key binding"
+msgstr ""
+
+#: settings/ShortcutsSettingsModule.qml:33
+#, kde-format
+msgid "Accelerator"
+msgstr ""
+
+#: settings/SpellcheckingSettingsModule.qml:15
+#, kde-format
+msgctxt "@action:button"
+msgid "Spell Checking"
+msgstr ""
+
+#: settings/SpellcheckingSettingsModule.qml:20
+#, kde-format
+msgctxt "@info:search keyword"
+msgid "Spelling"
+msgstr ""
+
+#: settings/SpellcheckingSettingsModule.qml:21
+#, kde-format
+msgctxt "@info:search keyword"
+msgid "Dictionary"
+msgstr ""
