@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kirigami-app-components\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 14:55+0000\n"
-"PO-Revision-Date: 2026-11-23 17:58+0300\n"
+"PO-Revision-Date: 2026-12-22 17:57+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: actioncollection/keysequencehelper.cpp:134
 #, kde-format
@@ -389,42 +389,40 @@ msgstr "%1 Hakkında…"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching settings"
-msgstr ""
+msgstr "Eşleşen ayar yok"
 
 #: settings/private/SonnetConfigPage.qml:42
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Enable automatic spell checking"
-msgstr ""
+msgstr "Otomatik yazım denetimini etkinleştir"
 
 #: settings/private/SonnetConfigPage.qml:53
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Ignore uppercase words"
-msgstr ""
+msgstr "BÜYÜK harfleri yok say"
 
 #: settings/private/SonnetConfigPage.qml:64
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Ignore hyphenated words"
-msgstr ""
+msgstr "Tire ile bölünmüş sözcükleri yok say"
 
 #: settings/private/SonnetConfigPage.qml:76
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Detect language automatically"
-msgstr ""
+msgstr "Dili kendiliğinden algıla"
 
 #: settings/private/SonnetConfigPage.qml:88
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Selected default language:"
-msgstr ""
+msgstr "Seçili varsayılan dil:"
 
 #: settings/private/SonnetConfigPage.qml:95
-#, fuzzy, kde-format
-#| msgctxt "No shortcut defined"
-#| msgid "None"
+#, kde-format
 msgctxt "No selected language"
 msgid "None"
 msgstr "Yok"
@@ -433,7 +431,7 @@ msgstr "Yok"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Additional Spell Checking Languages"
-msgstr ""
+msgstr "Ek yazım denetimi dilleri"
 
 #: settings/private/SonnetConfigPage.qml:121
 #, kde-format
@@ -441,92 +439,90 @@ msgid ""
 "%1 will provide spell checking and suggestions for the languages listed here "
 "when autodetection is enabled."
 msgstr ""
+"Otomatik algılama etkinleştirildiğinde, %1, burada listelenen diller için "
+"yazım denetimi ve öneriler sunacaktır."
 
 #: settings/private/SonnetConfigPage.qml:128
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Personal Dictionary"
-msgstr ""
+msgstr "Kişisel Sözlüğü Aç"
 
 #: settings/private/SonnetConfigPage.qml:143
 #, kde-format
 msgctxt "@title:window"
 msgid "Spell checking languages"
-msgstr ""
+msgstr "Yazım Denetimi Dilleri"
 
 #: settings/private/SonnetConfigPage.qml:158
-#, fuzzy, kde-format
-#| msgctxt "Default shortcut label when there is no shortcut"
-#| msgid "Default: None"
+#, kde-format
 msgid "Default Language"
-msgstr "Varsayılan: Yok"
+msgstr "Varsayılan dil"
 
 #: settings/private/SonnetConfigPage.qml:171
 #, kde-format
 msgctxt "@title:window"
 msgid "Spell checking dictionary"
-msgstr ""
+msgstr "Yazım Denetimi Sözlüğü"
 
 #: settings/private/SonnetConfigPage.qml:178
 #, kde-format
 msgctxt "Placeholder message"
 msgid "Add a new word to your personal dictionary…"
-msgstr ""
+msgstr "Kişisel sözlüğüne yeni bir sözcük ekle…"
 
 #: settings/private/SonnetConfigPage.qml:181
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Word"
-msgstr ""
+msgstr "Sözcük Ekle"
 
 #: settings/private/SonnetConfigPage.qml:216
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete word"
-msgstr ""
+msgstr "Sözcüğü sil"
 
 #: settings/SettingsView.qml:88
 #, kde-format
 msgctxt "@title:window"
 msgid "Settings"
-msgstr ""
+msgstr "Ayarlar"
 
 #: settings/ShortcutsSettingsModule.qml:25
-#, fuzzy, kde-format
-#| msgctxt "@title:dialog"
-#| msgid "Reserved Shortcut"
+#, kde-format
 msgid "Keyboard Shortcuts"
-msgstr "Ayrılmış Kısayol"
+msgstr "Klavye Kısayolları"
 
 #: settings/ShortcutsSettingsModule.qml:31
 #, kde-format
 msgid "Hotkey"
-msgstr ""
+msgstr "Kısayol düğmesi"
 
 #: settings/ShortcutsSettingsModule.qml:32
 #, kde-format
 msgid "Key binding"
-msgstr ""
+msgstr "Düğme bağıntısı"
 
 #: settings/ShortcutsSettingsModule.qml:33
 #, kde-format
 msgid "Accelerator"
-msgstr ""
+msgstr "İvmelendirici"
 
 #: settings/SpellcheckingSettingsModule.qml:15
 #, kde-format
 msgctxt "@action:button"
 msgid "Spell Checking"
-msgstr ""
+msgstr "Yazım Denetimi"
 
 #: settings/SpellcheckingSettingsModule.qml:20
 #, kde-format
 msgctxt "@info:search keyword"
 msgid "Spelling"
-msgstr ""
+msgstr "Yazım"
 
 #: settings/SpellcheckingSettingsModule.qml:21
 #, kde-format
 msgctxt "@info:search keyword"
 msgid "Dictionary"
-msgstr ""
+msgstr "Sözlük"

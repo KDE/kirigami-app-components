@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kirigami-app-components\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 14:55+0000\n"
-"PO-Revision-Date: 2026-11-28 04:55+0100\n"
+"PO-Revision-Date: 2026-12-22 07:10+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -389,42 +389,40 @@ msgstr "%1-ის შესახებ…"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching settings"
-msgstr ""
+msgstr "შესაბამისი პარამეტრების გარეშე"
 
 #: settings/private/SonnetConfigPage.qml:42
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Enable automatic spell checking"
-msgstr ""
+msgstr "მართლწერის ავტომატური შემოწმების ჩართვა"
 
 #: settings/private/SonnetConfigPage.qml:53
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Ignore uppercase words"
-msgstr ""
+msgstr "მთავრულით ნაწერი სიტყვების გამოტოვება"
 
 #: settings/private/SonnetConfigPage.qml:64
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Ignore hyphenated words"
-msgstr ""
+msgstr "ტირეების შემცველი სიტყვების იგნორი"
 
 #: settings/private/SonnetConfigPage.qml:76
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Detect language automatically"
-msgstr ""
+msgstr "ენების ავტომატური ამოცნობა"
 
 #: settings/private/SonnetConfigPage.qml:88
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Selected default language:"
-msgstr ""
+msgstr "აირჩიეთ ნაგულისხმევი ენა:"
 
 #: settings/private/SonnetConfigPage.qml:95
-#, fuzzy, kde-format
-#| msgctxt "No shortcut defined"
-#| msgid "None"
+#, kde-format
 msgctxt "No selected language"
 msgid "None"
 msgstr "არცერთი"
@@ -433,7 +431,7 @@ msgstr "არცერთი"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Additional Spell Checking Languages"
-msgstr ""
+msgstr "მართლწერის შემოწმების დამატებითი ენები"
 
 #: settings/private/SonnetConfigPage.qml:121
 #, kde-format
@@ -441,92 +439,90 @@ msgid ""
 "%1 will provide spell checking and suggestions for the languages listed here "
 "when autodetection is enabled."
 msgstr ""
+"%1 წარმოგიდგენთ მართლწერის შემოწმებისა და მინიშნებებს აქ ჩამოთვლილი "
+"ენებისთვის, როცა ავტომატური არჩევა ჩართულია."
 
 #: settings/private/SonnetConfigPage.qml:128
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Personal Dictionary"
-msgstr ""
+msgstr "პირადი ლექსიკონის გახსნა"
 
 #: settings/private/SonnetConfigPage.qml:143
 #, kde-format
 msgctxt "@title:window"
 msgid "Spell checking languages"
-msgstr ""
+msgstr "მართლწერის შემოწმების ენები"
 
 #: settings/private/SonnetConfigPage.qml:158
-#, fuzzy, kde-format
-#| msgctxt "Default shortcut label when there is no shortcut"
-#| msgid "Default: None"
+#, kde-format
 msgid "Default Language"
-msgstr "ნაგულისხმევი: არცერთი"
+msgstr "ნაგულისხმევი ენა"
 
 #: settings/private/SonnetConfigPage.qml:171
 #, kde-format
 msgctxt "@title:window"
 msgid "Spell checking dictionary"
-msgstr ""
+msgstr "მართლწერის შემოწმების ლექსიკონი"
 
 #: settings/private/SonnetConfigPage.qml:178
 #, kde-format
 msgctxt "Placeholder message"
 msgid "Add a new word to your personal dictionary…"
-msgstr ""
+msgstr "დაამატეთ ახალი სიტყვა თქვენს პირად ლექსიკონში…"
 
 #: settings/private/SonnetConfigPage.qml:181
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Word"
-msgstr ""
+msgstr "სიტყვის დამატება"
 
 #: settings/private/SonnetConfigPage.qml:216
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete word"
-msgstr ""
+msgstr "სიტყვის წაშლა"
 
 #: settings/SettingsView.qml:88
 #, kde-format
 msgctxt "@title:window"
 msgid "Settings"
-msgstr ""
+msgstr "მორგება"
 
 #: settings/ShortcutsSettingsModule.qml:25
-#, fuzzy, kde-format
-#| msgctxt "@title:dialog"
-#| msgid "Reserved Shortcut"
+#, kde-format
 msgid "Keyboard Shortcuts"
-msgstr "დარეზერვებულია მალსახმობი"
+msgstr "კლავიატურის მალსახსმობები"
 
 #: settings/ShortcutsSettingsModule.qml:31
 #, kde-format
 msgid "Hotkey"
-msgstr ""
+msgstr "მალსახმობი ღილაკი"
 
 #: settings/ShortcutsSettingsModule.qml:32
 #, kde-format
 msgid "Key binding"
-msgstr ""
+msgstr "ღილაკის მიბმა"
 
 #: settings/ShortcutsSettingsModule.qml:33
 #, kde-format
 msgid "Accelerator"
-msgstr ""
+msgstr "ამაჩქარებელი"
 
 #: settings/SpellcheckingSettingsModule.qml:15
 #, kde-format
 msgctxt "@action:button"
 msgid "Spell Checking"
-msgstr ""
+msgstr "მართლწერის შემოწმება"
 
 #: settings/SpellcheckingSettingsModule.qml:20
 #, kde-format
 msgctxt "@info:search keyword"
 msgid "Spelling"
-msgstr ""
+msgstr "მართლწერა"
 
 #: settings/SpellcheckingSettingsModule.qml:21
 #, kde-format
 msgctxt "@info:search keyword"
 msgid "Dictionary"
-msgstr ""
+msgstr "ლექსიკონი"
