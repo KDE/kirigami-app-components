@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: kirigami-app-components\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 14:55+0000\n"
-"PO-Revision-Date: 2026-11-19 17:02+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavianlatin\n"
@@ -386,51 +386,49 @@ msgstr "O %1…|/|O $[dat %1]…"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching settings"
-msgstr ""
+msgstr "Nema odgovarajućih postavki"
 
 #: settings/private/SonnetConfigPage.qml:42
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Enable automatic spell checking"
-msgstr ""
+msgstr "Uključi automatsku provjeru pravopisa"
 
 #: settings/private/SonnetConfigPage.qml:53
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Ignore uppercase words"
-msgstr ""
+msgstr "Ignoriši riječi pisane velikim slovima"
 
 #: settings/private/SonnetConfigPage.qml:64
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Ignore hyphenated words"
-msgstr ""
+msgstr "Ignoriši riječi sa crticom"
 
 #: settings/private/SonnetConfigPage.qml:76
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Detect language automatically"
-msgstr ""
+msgstr "Automatski otkrivaj jezik"
 
 #: settings/private/SonnetConfigPage.qml:88
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Selected default language:"
-msgstr ""
+msgstr "Izabrani podrazumijevani jezik:"
 
 #: settings/private/SonnetConfigPage.qml:95
-#, fuzzy, kde-format
-#| msgctxt "No shortcut defined"
-#| msgid "None"
+#, kde-format
 msgctxt "No selected language"
 msgid "None"
-msgstr "nijedna"
+msgstr "nijedan"
 
 #: settings/private/SonnetConfigPage.qml:115
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Additional Spell Checking Languages"
-msgstr ""
+msgstr "Dodatni jezici za provjeru pravopisa"
 
 #: settings/private/SonnetConfigPage.qml:121
 #, kde-format
@@ -438,92 +436,90 @@ msgid ""
 "%1 will provide spell checking and suggestions for the languages listed here "
 "when autodetection is enabled."
 msgstr ""
+"%1 će pružati provjeru pravopisa i prijedloge za ovdje navedene jezike kada "
+"je uključeno automatsko otkrivanje."
 
 #: settings/private/SonnetConfigPage.qml:128
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Personal Dictionary"
-msgstr ""
+msgstr "Otvori lični rječnik"
 
 #: settings/private/SonnetConfigPage.qml:143
 #, kde-format
 msgctxt "@title:window"
 msgid "Spell checking languages"
-msgstr ""
+msgstr "Jezici za provjeru pravopisa"
 
 #: settings/private/SonnetConfigPage.qml:158
-#, fuzzy, kde-format
-#| msgctxt "Default shortcut label when there is no shortcut"
-#| msgid "Default: None"
+#, kde-format
 msgid "Default Language"
-msgstr "Podrazumijevana: nijedna"
+msgstr "Podrazumijevani jezik"
 
 #: settings/private/SonnetConfigPage.qml:171
 #, kde-format
 msgctxt "@title:window"
 msgid "Spell checking dictionary"
-msgstr ""
+msgstr "Rječnik za provjeru pravopisa"
 
 #: settings/private/SonnetConfigPage.qml:178
 #, kde-format
 msgctxt "Placeholder message"
 msgid "Add a new word to your personal dictionary…"
-msgstr ""
+msgstr "Dodajte novu riječ u lični rječnik…"
 
 #: settings/private/SonnetConfigPage.qml:181
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Word"
-msgstr ""
+msgstr "Dodaj riječ"
 
 #: settings/private/SonnetConfigPage.qml:216
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete word"
-msgstr ""
+msgstr "Obriši riječ"
 
 #: settings/SettingsView.qml:88
 #, kde-format
 msgctxt "@title:window"
 msgid "Settings"
-msgstr ""
+msgstr "Postavke"
 
 #: settings/ShortcutsSettingsModule.qml:25
-#, fuzzy, kde-format
-#| msgctxt "@title:dialog"
-#| msgid "Reserved Shortcut"
+#, kde-format
 msgid "Keyboard Shortcuts"
-msgstr "Rezervisana prečica"
+msgstr "Prečice sa tastature"
 
 #: settings/ShortcutsSettingsModule.qml:31
 #, kde-format
 msgid "Hotkey"
-msgstr ""
+msgstr "Prečica"
 
 #: settings/ShortcutsSettingsModule.qml:32
 #, kde-format
 msgid "Key binding"
-msgstr ""
+msgstr "Sveza tastera"
 
 #: settings/ShortcutsSettingsModule.qml:33
 #, kde-format
 msgid "Accelerator"
-msgstr ""
+msgstr "Ubrzivač"
 
 #: settings/SpellcheckingSettingsModule.qml:15
 #, kde-format
 msgctxt "@action:button"
 msgid "Spell Checking"
-msgstr ""
+msgstr "Provjera pravopisa"
 
 #: settings/SpellcheckingSettingsModule.qml:20
 #, kde-format
 msgctxt "@info:search keyword"
 msgid "Spelling"
-msgstr ""
+msgstr "Pravopis"
 
 #: settings/SpellcheckingSettingsModule.qml:21
 #, kde-format
 msgctxt "@info:search keyword"
 msgid "Dictionary"
-msgstr ""
+msgstr "Rječnik"
