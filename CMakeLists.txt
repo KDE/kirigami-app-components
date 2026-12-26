@@ -36,7 +36,7 @@ include(ECMFindQmlModule)
 option(BUILD_EXAMPLES "Build example applications" OFF)
 
 set(REQUIRED_QT_VERSION 6.8.0)
-find_package(Qt6 6.5 REQUIRED COMPONENTS Quick Widgets QuickControls2)
+find_package(Qt6 ${REQUIRED_QT_VERSION} REQUIRED COMPONENTS Quick Widgets QuickControls2)
 find_package(KF6 ${KF_DEP_VERSION} REQUIRED COMPONENTS Config GuiAddons KirigamiPlatform ItemModels I18n)
 
 if (BUILD_TESTING)
