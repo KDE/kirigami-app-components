@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kirigami-app-components\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 14:55+0000\n"
-"PO-Revision-Date: 2026-12-09 11:27+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -207,7 +207,7 @@ msgstr ""
 "KDE ir kopīgs projekts: tā virzienu vai produktus nekontrolē neviena "
 "atsevišķa organizācija. Tā vietā mēs strādājam kopā, lai sasniegtu kopīgo "
 "mērķi — izveidot pasaulē labāko brīvo programmatūru. Ikviens ir aicināts "
-"pievienoties un piedalīties KDE veidošanā, arī Jūs."
+"pievienoties un piedalīties KDE veidošanā, arī jūs."
 
 #: actioncollection/qml/private/AboutKDEPage.qml:90
 #, kde-format
@@ -237,14 +237,14 @@ msgid ""
 "\"Wishlist\"."
 msgstr ""
 "Programmatūru vienmēr var uzlabot, un KDE komanda ir gatava to darīt. Tomēr "
-"Jums, lietotājam, ir jāpastāsta mums, kas nedarbojas tā, kā gaidīts, vai ko "
+"jums, lietotājam, ir jāpastāsta mums, kas nedarbojas tā, kā gaidīts, vai ko "
 "varētu darīt labāk.\n"
 "\n"
 "KDE ir kļūdu izsekošanas sistēma. Izmantojiet zemāk esošo pogu, lai ziņotu "
 "par kļūdu, vai izmantojiet programmas lapu „Par“, lai ziņotu par tieši šīs "
 "programmas kļūdu.\n"
 "\n"
-"Ja Jums ir ieteikums uzlabojumam, varat to reģistrēt kļūdu izsekošanas "
+"Ja jums ir ieteikums uzlabojumam, varat to reģistrēt kļūdu izsekošanas "
 "sistēmā. Pārliecinieties, ka norādāt nopietnību „Wishlist“."
 
 #: actioncollection/qml/private/AboutKDEPage.qml:116
@@ -269,7 +269,7 @@ msgid ""
 msgstr ""
 "Lai būtu KDE komandas dalībnieks, nav obligāti jābūt programmētājam. Varat "
 "pievienoties valodu komandām, kas tulko programmu saskarnes. Varat veidot "
-"grafiku, motīvus, skaņas un uzlabot dokumentāciju. Izvēle ir Jūsu!"
+"grafiku, motīvus, skaņas un uzlabot dokumentāciju. Izvēle ir jūsu!"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:139
 #, kde-format
@@ -322,9 +322,9 @@ msgstr ""
 "rodas, sniedzot ieguldījumu. Pārējie līdzekļi tiek izmantoti juridiskam "
 "atbalstam un konferenču un sanāksmju rīkošanai.\n"
 "\n"
-"Aicinām arī Jūs atbalstīt mūsu darbu ar finansiālu ziedojumu.\n"
+"Aicinām arī jūs atbalstīt mūsu darbu ar finansiālu ziedojumu.\n"
 "\n"
-"Jau iepriekš liels paldies par Jūsu atbalstu!"
+"Jau iepriekš liels paldies par jūsu atbalstu!"
 
 #: actioncollection/qml/private/AboutKDEPage.qml:176
 #, kde-format
@@ -385,42 +385,40 @@ msgstr "Par „%1“…"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching settings"
-msgstr ""
+msgstr "Nav atbilstošu iestatījumu"
 
 #: settings/private/SonnetConfigPage.qml:42
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Enable automatic spell checking"
-msgstr ""
+msgstr "Ieslēgt automātisko pareizrakstības pārbaudi"
 
 #: settings/private/SonnetConfigPage.qml:53
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Ignore uppercase words"
-msgstr ""
+msgstr "Ignorēt ar lielajiem burtiem rakstītus vārdus"
 
 #: settings/private/SonnetConfigPage.qml:64
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Ignore hyphenated words"
-msgstr ""
+msgstr "Ignorēt vārdus, kas satur defisi"
 
 #: settings/private/SonnetConfigPage.qml:76
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Detect language automatically"
-msgstr ""
+msgstr "Automātiski noteikt valodu"
 
 #: settings/private/SonnetConfigPage.qml:88
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Selected default language:"
-msgstr ""
+msgstr "Atlasītā noklusējuma valoda:"
 
 #: settings/private/SonnetConfigPage.qml:95
-#, fuzzy, kde-format
-#| msgctxt "No shortcut defined"
-#| msgid "None"
+#, kde-format
 msgctxt "No selected language"
 msgid "None"
 msgstr "Nav"
@@ -429,7 +427,7 @@ msgstr "Nav"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Additional Spell Checking Languages"
-msgstr ""
+msgstr "Papildu pareizrakstības pārbaudes valodas"
 
 #: settings/private/SonnetConfigPage.qml:121
 #, kde-format
@@ -437,92 +435,90 @@ msgid ""
 "%1 will provide spell checking and suggestions for the languages listed here "
 "when autodetection is enabled."
 msgstr ""
+"%1 nodrošinās pareizrakstības pārbaudi un ieteikumus šeit uzskaitītajām "
+"valodām, ja ir ieslēgta automātiskā noteikšana."
 
 #: settings/private/SonnetConfigPage.qml:128
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Personal Dictionary"
-msgstr ""
+msgstr "Atvērt personīgo vārdnīcu"
 
 #: settings/private/SonnetConfigPage.qml:143
 #, kde-format
 msgctxt "@title:window"
 msgid "Spell checking languages"
-msgstr ""
+msgstr "Pareizrakstības pārbaudes valodas"
 
 #: settings/private/SonnetConfigPage.qml:158
-#, fuzzy, kde-format
-#| msgctxt "Default shortcut label when there is no shortcut"
-#| msgid "Default: None"
+#, kde-format
 msgid "Default Language"
-msgstr "Noklusējums: nav"
+msgstr "Noklusējuma valoda"
 
 #: settings/private/SonnetConfigPage.qml:171
 #, kde-format
 msgctxt "@title:window"
 msgid "Spell checking dictionary"
-msgstr ""
+msgstr "Pareizrakstības pārbaudes vārdnīca"
 
 #: settings/private/SonnetConfigPage.qml:178
 #, kde-format
 msgctxt "Placeholder message"
 msgid "Add a new word to your personal dictionary…"
-msgstr ""
+msgstr "Pievienot jaunu vārdu personīgajai vārdnīcai…"
 
 #: settings/private/SonnetConfigPage.qml:181
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Word"
-msgstr ""
+msgstr "Pievienot vārdu"
 
 #: settings/private/SonnetConfigPage.qml:216
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete word"
-msgstr ""
+msgstr "Dzēst vārdu"
 
 #: settings/SettingsView.qml:88
 #, kde-format
 msgctxt "@title:window"
 msgid "Settings"
-msgstr ""
+msgstr "Iestatījumi"
 
 #: settings/ShortcutsSettingsModule.qml:25
-#, fuzzy, kde-format
-#| msgctxt "@title:dialog"
-#| msgid "Reserved Shortcut"
+#, kde-format
 msgid "Keyboard Shortcuts"
-msgstr "Rezervēta saīsne"
+msgstr "Tastatūras saīsnes"
 
 #: settings/ShortcutsSettingsModule.qml:31
 #, kde-format
 msgid "Hotkey"
-msgstr ""
+msgstr "karstais taustiņš"
 
 #: settings/ShortcutsSettingsModule.qml:32
 #, kde-format
 msgid "Key binding"
-msgstr ""
+msgstr "taustiņu piesaiste"
 
 #: settings/ShortcutsSettingsModule.qml:33
 #, kde-format
 msgid "Accelerator"
-msgstr ""
+msgstr "paātrinātājs"
 
 #: settings/SpellcheckingSettingsModule.qml:15
 #, kde-format
 msgctxt "@action:button"
 msgid "Spell Checking"
-msgstr ""
+msgstr "Pareizrakstības pārbaude"
 
 #: settings/SpellcheckingSettingsModule.qml:20
 #, kde-format
 msgctxt "@info:search keyword"
 msgid "Spelling"
-msgstr ""
+msgstr "pareizrakstība"
 
 #: settings/SpellcheckingSettingsModule.qml:21
 #, kde-format
 msgctxt "@info:search keyword"
 msgid "Dictionary"
-msgstr ""
+msgstr "vārdnīca"
