@@ -207,7 +207,7 @@ msgstr ""
 "KDE — hamkorlikka asoslangan taşkilot: uning yönalişi yoki mahsulotlarini "
 "birorta yagona subyekt nazorat qilmaydi. Buning örniga biz dunyodagi eng "
 "yaxşi Erkin dasturiy taʼminotni yaratişdek umumiy maqsad sari birgalikda "
-"harakat qilamiz. KDEʼga qöşiliş va hissa qöşişga har kim, jumladan siz ham "
+"harakat qilamiz. KDEga qöşiliş va hissa qöşişga har kim, jumladan siz ham "
 "taklif etilasiz."
 
 #: actioncollection/qml/private/AboutKDEPage.qml:90
@@ -317,7 +317,7 @@ msgstr ""
 "yaratiş xarajatsiz emas.\n"
 "\n"
 "Işlab çiqişni qöllab-quvvatlaş uçun KDE hamjamiyati Germaniyada rasman "
-"röyxatdan ötgan notijorat taşkilot — KDE e.V.ʼni tuzgan. KDE e.V. huquqiy va "
+"röyxatdan ötgan notijorat taşkilot — KDE e.V.ni tuzgan. KDE e.V. huquqiy va "
 "moliyaviy masalalarda KDE hamjamiyatini ifodalaydi.\n"
 "\n"
 "KDE turli xil hissalardan, jumladan moliyaviy yordamdan ham manfaatdor. Biz "
@@ -328,7 +328,7 @@ msgstr ""
 "Sizni saʼy-harakatlarimizni moliyaviy xayriya bilan qöllab-quvvatlaşga "
 "daʼvat etamiz.\n"
 "\n"
-"Qöllab-quvvatlavingiz uçun oldindan katta rahmat."
+"Qöllab-quvvatlovingiz uçun oldindan katta rahmat."
 
 #: actioncollection/qml/private/AboutKDEPage.qml:176
 #, kde-format
